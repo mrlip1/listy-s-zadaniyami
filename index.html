@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Листы с заданиями для 1-4 класса</title>
+<meta name="description" content="Образец генератора: семь видов заданий, лист А4 на экране и тот же лист в PDF">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23b4cfae'/%3E%3Cpath d='M4 5h8M4 8h8M4 11h5' stroke='%231d3b29' stroke-width='1.3'/%3E%3C/svg%3E">
+<link rel="preload" href="f/Golos-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+  <section class="oblozhka" aria-label="Настройки листа">
+    <header>
+      <h1>Тетрадь</h1>
+      <p class="nadpis"><span>для</span><b id="dlya"></b></p>
+      <p class="nadpis kor"><b id="kl"></b><span>класса</span></p>
+    </header>
+    <div class="vidy" id="vidy" role="radiogroup" aria-label="Вид задания"></div>
+    <form id="nastr" autocomplete="off"></form>
+  </section>
+  <section class="stol" aria-label="Лист">
+    <div class="deystviya">
+      <button id="novyj" type="button">Новый вариант</button>
+      <button id="pdf" type="button" class="glav">Скачать PDF</button>
+      <button id="ssylka" type="button" class="tiho">Ссылка на этот лист</button>
+      <p id="skolko" role="status"></p>
+    </div>
+    <p id="zamet" role="status" hidden></p>
+    <div id="listy"></div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
